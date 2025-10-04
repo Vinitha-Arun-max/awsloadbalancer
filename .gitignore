@@ -1,0 +1,31 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+*.tfplan
+
+# Crash logs
+crash.log
+
+# Ignore sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Ignore override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore Terraform working directory
+.terraform/
+.terraform.lock.hcl
+
+# Editor / OS files
+*.swp
+*.bak
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
